@@ -149,16 +149,6 @@ ArogyaLensAI/
 - Deploy the dashboard online.
 - Explore additional clustering and statistical methods.
 
-## Academic Project
-
-**University:** Shri Ramswaroop Memorial University  
-**Department:** Data Science and Artificial Intelligence  
-**Semester:** 5th Semester  
-**Project Team:** Data Medics  
-**Submitted By:** Syed Mohd Raza Rizvi  
-**Roll Number:** 202410101150086  
-**Project Guide:** [Add Guide Name]
-
 ## Acknowledgement
 
 This project uses district-level health data from NFHS-5. The project was developed for academic learning and exploratory data analysis.
